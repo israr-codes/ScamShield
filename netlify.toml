@@ -2,3 +2,17 @@
   base = "frontend"
   command = "cd ../backend && npm install && cd ../frontend && npm install && npm run build"
   publish = "dist"
+
+[functions]
+  directory = "../netlify/functions"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
