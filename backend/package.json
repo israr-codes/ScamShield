@@ -12,10 +12,11 @@
   "engines": {
     "node": ">=20"
   },
-  "dependencies": {
+"dependencies": {
     "dotenv": "^16.6.1",
     "express": "^5.1.0",
     "express-rate-limit": "^8.1.0",
-    "helmet": "^8.1.0"
+    "helmet": "^8.1.0",
+    "serverless-http": "^3.2.0"
   }
 }
